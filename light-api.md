@@ -6,6 +6,7 @@ The device will connect to the network and open a udp server on port 80
 
 Incoming messages will be handled:
 
+* FILL R G B
 * SETALL rgbrgbrgbrgb…
 * SET idx rgb idx rgb idx rgb
 * FADEALL intensity
