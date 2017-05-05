@@ -1,3 +1,5 @@
+## See [harware readme in repo](https://github.com/adventure-collective/lanterns/tree/master/hardware)
+
 ## Stuff
 
 * https://nodemcu.readthedocs.io/en/master/
